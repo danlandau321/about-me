@@ -4,4 +4,4 @@ Marketing lead at Andrew Ng's AI Fund venture studio — advising startups on br
 
 Also an artist. Fearless Portraits (danlandau.net) is a book I published of ink portraits on vintage maps, telling stories of women who changed the world.
 
-The repos here are things I've built to solve real problems and teach myself coding — a daily personal newspaper, an investor outreach tool, a clipboard manager, a site monitor, full websites and more.
+The repos here are things I've built to solve real problems and teach myself coding — a daily personal newspaper, an end-to-end outreach tool, a clipboard manager, a site monitor, full websites and more.
